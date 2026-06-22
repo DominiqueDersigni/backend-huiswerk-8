@@ -5,7 +5,6 @@ Bij het technisch ontwerp is het belangrijk om te kijken aan welke eisen een app
 
 Aan de hand van het klassendiagram kun je een verhaal vertellen over de applicatie. Hierin wordt duidelijk welke klassen de applicatie heeft en hoe deze in relatie tot elkaar staan.
 
-
 ## Opdrachtbeschrijving
 Je gaat de requirements en een klassendiagram voor een fictief bedrijf opstellen. Bij 'Storytime' vind je de informatie die je nodig hebt over dit bedrijf. Vind je het nog lastig om te bepalen of een requirement een functionele of niet-funtionele eis is? Lees dan Hoofdstuk 2 van de cursus Software Design en Documentatie nog eens door.
 
@@ -17,7 +16,7 @@ De opdracht moet voldoen aan de volgende voorwaarden:
 
 ![Shop!](./assets/shop.jpg)
 
-
+-----
 ## Storytime
 
 In 1970 is Dhr. P. Langevelden een vinylwinkel begonnen in Zaandam. Toendertijd waren platen veel gebruikerlijker dan nu. iedereen had een platenspeler thuis, iets wat we vandaag de dag bijna niet voor kunnen stellen. Maar door de opmars van [StopKillingGames](https://en.wikipedia.org/wiki/Stop_Killing_Games) om eigenaar te zijn van een product heeft Dhr. Langevelden zijn kleine winkel uitgebreid omdat hij verwacht dat dit ook voor muziek zal gaan gelden. Hij begon als eenmanszaak en had vorig jaar 10 personeelsleden in vaste dienst. Dit jaar heeft Dhr. Langevelden besloten om te starten met het afbouwen van zijn werkzaamheden: zijn drie kinderen gaan de zaak overnemen.
